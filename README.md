@@ -1,12 +1,47 @@
-# React + Vite
+# 📖 FAQ Comment System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **FAQ (Frequently Asked Questions) system with a nested comment feature**, built using **React and Bootstrap**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Features
+-  **Search FAQs** by question, answer, or comments
+-  **FAQ List** with expandable/collapsible cards
+-  **Comment System** with nested replies
+-  Responsive UI using Bootstrap 5
+-  Built with Vite for fast development
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Tech Stack
+- React.js (Hooks & Functional Components)
+- Bootstrap 5
+- JavaScript (ES6+)
+- CSS (custom styling)
+- Vite (for bundling & dev server)
+
+---
+
+##  How It Works
+1. **App.js** – Root component that manages FAQs, search, and comments state.
+2. **SearchBar** – Lets users filter FAQs dynamically.
+3. **FAQList** – Displays FAQs after filtering by search term.
+4. **FAQCard** – Shows each FAQ with toggle for open/close and comment section.
+5. **CommentSection** – Displays comments + allows replies.
+6. **Comment** – Recursive component to show nested replies.
+7. **CommentForm** – Add a new comment or reply.
+
+---
+
+ Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Minahili/faq-comment-system.git
+cd FAQs
+
+npm install
+
+npm run dev
+
+
